@@ -1,0 +1,18 @@
+2026-03-10 22:03:06,939 - INFO - Testing Flight Booking Page
+2026-03-10 22:03:11,510 - INFO - Departure: Mumbai and Arrival: Bengaluru is successfull
+2026-03-10 22:03:12,169 - INFO - Selected Date
+2026-03-10 22:03:12,637 - INFO - Flight Type: One Way is successfull
+2026-03-10 22:03:13,807 - INFO - Searching Flights
+2026-03-10 22:03:27,360 - INFO - Entered to Booking Page
+2026-03-10 22:03:27,361 - INFO - Booking Page: <pages.BookingPage.Booking object at 0x0000025A08BB5FD0>
+2026-03-10 22:03:30,091 - INFO - Selected Title: Mr
+2026-03-10 22:03:31,195 - INFO - Selected Country: IN +91 is successfull
+2026-03-10 22:03:32,049 - INFO - ('Nishchal', 'Umapathi', 'nishu@gmail.com', '9123456780') is successfull
+2026-03-10 22:03:33,377 - INFO - Selected Nationality: India is successfull
+2026-03-10 22:03:35,102 - INFO - Selected Date: 23 and Month: 04 Apr and Year: 2003
+2026-03-10 22:03:35,259 - INFO - ID Number: 123456789
+2026-03-10 22:03:42,696 - INFO - Payment Method is successfull
+2026-03-10 22:03:47,232 - INFO - Agreed to the Terms & Conditions and Privacy Policy
+2026-03-10 22:03:51,833 - INFO - Confirmed Booking
+2026-03-10 22:04:03,190 - INFO - Downloaded Invoice
+2026-03-10 22:04:03,191 - INFO - One Way Booking is successfull
